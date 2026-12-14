@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/pref_cnd-mcp",
+  "title": "Prefeituras: CND Municipal Unificada",
+  "description": "Issues the municipal tax clearance certificate of the given city hall (state and city), by CPF, CNPJ",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/pref_cnd-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_pref_cnd"
+    }
+  ]
+}
